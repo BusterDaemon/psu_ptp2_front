@@ -1,0 +1,67 @@
+{
+    "_readme": [
+        "This file locks the dependencies of your project to a known state",
+        "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
+        "This file is @generated automatically"
+    ],
+    "content-hash": "ca906446ab69694cbcdea63fe05e71ee",
+    "packages": [
+        {
+            "name": "square/pjson",
+            "version": "v0.6.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/square/pjson.git",
+                "reference": "e6abb214447a41ff10d5ec70766870c31a896175"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/square/pjson/zipball/e6abb214447a41ff10d5ec70766870c31a896175",
+                "reference": "e6abb214447a41ff10d5ec70766870c31a896175",
+                "shasum": ""
+            },
+            "require": {
+                "php": ">=8.0"
+            },
+            "require-dev": {
+                "orchestra/testbench": "^7.11",
+                "phpstan/phpstan": "^1.8",
+                "phpunit/phpunit": "^9.5",
+                "squizlabs/php_codesniffer": "^3.7",
+                "symfony/var-dumper": "^6.0"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "Square\\Pjson\\": "src/",
+                    "Square\\Pjson\\Tests\\": "tests/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "Apache-2.0"
+            ],
+            "authors": [
+                {
+                    "name": "Seb",
+                    "email": "sebastien@squareup.com"
+                }
+            ],
+            "description": "Library for JSON <=> PHP model serialization / deserialization. Deserialize JSON directly into your object model PHP classes.",
+            "support": {
+                "issues": "https://github.com/square/pjson/issues",
+                "source": "https://github.com/square/pjson/tree/v0.6.0"
+            },
+            "time": "2025-02-06T17:38:01+00:00"
+        }
+    ],
+    "packages-dev": [],
+    "aliases": [],
+    "minimum-stability": "stable",
+    "stability-flags": {},
+    "prefer-stable": false,
+    "prefer-lowest": false,
+    "platform": {},
+    "platform-dev": {},
+    "plugin-api-version": "2.9.0"
+}

@@ -1,0 +1,130 @@
+@font-face {
+    font-family: 'Topper font';
+    src: url('../fonts/AlegreyaSans-Regular.ttf');
+}
+
+@font-face {
+    font-family: 'Base font';
+    src: url('../fonts/AlegreyaSans-Medium.ttf');
+}
+
+@font-face {
+    font-family: 'Base font bold';
+    src: url('../fonts/AlegreyaSans-Bold.ttf');
+}
+
+body {
+    margin: 0;
+}
+
+#topper {
+    display: flex;
+    width: 100%;
+    background-color: green;
+    align-content: center;
+    align-items: center;
+    justify-content: center;
+    padding-top: 1ex;
+    padding-bottom: 1ex;
+    flex-wrap: nowrap;
+    column-gap: 3ex;
+    font-family: 'Topper font';
+    font-size: large;
+    font-weight: 700;
+}
+
+#topper a {
+    text-decoration: none;
+    color: aliceblue;
+}
+
+#root {
+    display: flex;
+    width: 100%;
+    flex-direction: column;
+    background-image: url('../img/motherland.jpg');
+    background-size: cover;
+    background-position: 25%;
+    background-blend-mode: darken;
+    background-repeat: no-repeat;
+    background-color: rgba(0, 0, 0, 0.4);
+    border-width: 2px;
+    font-family: 'Base font';
+    font-size: larger;
+    align-items: center;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding-bottom: 5%;
+}
+
+#products {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 1em;
+}
+
+.product {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: rgba(200, 170, 200, 0.4);
+    width: fit-content;
+    padding: 1cap;
+    margin-top: 1ch;
+    margin-bottom: 1ch;
+    user-select: none;
+    -moz-user-select: none;
+}
+
+.product img {
+    height: 200px;
+}
+
+.dtBtn {
+    background-color: antiquewhite;
+    padding: 1ch;
+    cursor: pointer;
+    font-family: 'Base font';
+    font-size: large;
+    border: 0;
+}
+
+#details {
+    display: flex;
+    flex-direction: row;
+    gap: 2em;
+}
+
+#details img {
+    width: 256px;
+}
+
+.prdDetails {
+    display: flex;
+    flex-direction: column;
+}
+
+.detSubmitBtns {
+    display: flex;
+    flex-direction: row;
+    gap: 1em;
+    padding-top: 1cap;
+}
+
+#addDetails {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5ch 1ch;
+    background-color: rgba(66, 66, 66, 0.2);
+    padding: 1ch 1ch 1ch 1ch;
+}
+
+.addDetail {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 2ch;
+}

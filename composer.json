@@ -1,0 +1,18 @@
+{
+    "name": "busterd/goida-front",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "Busterd\\GoidaFront\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Buster Daemon",
+            "email": "bugsbunnygdi@pm.me"
+        }
+    ],
+    "require": {
+        "square/pjson": "^0.6.0"
+    }
+}
